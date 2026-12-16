@@ -1,0 +1,9 @@
+{
+  "baseline": {
+    "Finance": ["SG-Finance-Users", "SAP-Finance-Read"],
+    "IT Support": ["SG-IT-Support", "Helpdesk-Tools"],
+    "Sales": ["SG-Sales-Users", "Salesforce-Users"],
+    "Operations": ["SG-Ops-Users"],
+    "Security": ["SG-Security-Users", "Security-Tools"]
+  }
+}

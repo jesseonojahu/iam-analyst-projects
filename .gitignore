@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 output/
+findings.csv
+audit.jsonl
+directory.updated.json

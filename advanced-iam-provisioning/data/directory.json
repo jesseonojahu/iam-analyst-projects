@@ -1,0 +1,12 @@
+{
+  "1001": {"name": "Amara Okafor", "department": "Finance", "enabled": true,
+           "groups": ["SG-Finance-Users", "SAP-Finance-Read"]},
+  "1002": {"name": "Ben Clarke", "department": "IT Support", "enabled": true,
+           "groups": ["Domain Admins", "Helpdesk-Tools", "SG-IT-Support"]},
+  "1003": {"name": "Chloe Mensah", "department": "Sales", "enabled": true,
+           "groups": ["Project-Alpha", "SG-Sales-Users", "Salesforce-Users"]},
+  "1004": {"name": "David Reyes", "department": "IT Support", "enabled": true,
+           "groups": ["Domain Admins", "Helpdesk-Tools", "SG-IT-Support"]},
+  "1005": {"name": "Eve Hughes", "department": "Operations", "enabled": true,
+           "groups": ["SG-Ops-Users"]}
+}

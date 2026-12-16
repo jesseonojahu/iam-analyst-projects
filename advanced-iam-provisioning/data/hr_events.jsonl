@@ -1,0 +1,7 @@
+{"type": "joiner", "employee_id": "1006", "name": "Femi Adeyemi", "department": "Security"}
+{"type": "joiner", "employee_id": "1007", "name": "Grace Liu", "department": "Finance"}
+{"type": "mover", "employee_id": "1003", "department": "Operations"}
+{"type": "leaver", "employee_id": "1004"}
+{"type": "leaver", "employee_id": "9999"}
+{"type": "joiner", "employee_id": "1001", "name": "Amara Okafor", "department": "Finance"}
+{"type": "transfer", "employee_id": "1005"}
