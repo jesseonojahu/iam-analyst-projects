@@ -1,0 +1,14 @@
+user_id,name,manager,application,role
+2001,Amara Okafor,Grace Liu,SAP,Create Vendor
+2001,Amara Okafor,Grace Liu,SAP,Approve Payment
+2002,Ben Clarke,Femi Adeyemi,AzureAD,Security Administrator
+2002,Ben Clarke,Femi Adeyemi,AzureAD,Global Administrator
+2002,Ben Clarke,Femi Adeyemi,AzureAD,Audit Reader
+2003,Chloe Mensah,Grace Liu,SAP,Create Vendor
+2003,Chloe Mensah,Grace Liu,Salesforce,Standard User
+2004,David Reyes,Femi Adeyemi,M365,Compliance Auditor
+2004,David Reyes,Femi Adeyemi,AzureAD,Exchange Administrator
+2005,Eve Hughes,Ben Clarke,SAP,Approve Payment
+2005,Eve Hughes,Ben Clarke,Salesforce,Standard User
+2006,Femi Adeyemi,Ben Clarke,AzureAD,Security Administrator
+2006,Femi Adeyemi,Ben Clarke,SAP,Basis Administrator

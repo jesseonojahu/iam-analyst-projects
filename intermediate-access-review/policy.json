@@ -1,0 +1,29 @@
+{
+  "max_privileged_roles_per_user": 1,
+  "privileged_roles": [
+    "AzureAD:Global Administrator",
+    "AzureAD:Security Administrator",
+    "AzureAD:Exchange Administrator",
+    "SAP:Basis Administrator"
+  ],
+  "sod_conflicts": [
+    {
+      "id": "SOD-001",
+      "severity": "critical",
+      "description": "Vendor creation and payment approval must be held by different people",
+      "entitlements": ["SAP:Create Vendor", "SAP:Approve Payment"]
+    },
+    {
+      "id": "SOD-002",
+      "severity": "high",
+      "description": "Users cannot both administer and audit the same directory",
+      "entitlements": ["AzureAD:Security Administrator", "AzureAD:Audit Reader"]
+    },
+    {
+      "id": "SOD-003",
+      "severity": "high",
+      "description": "Mailbox administration and mailbox audit access must be separated",
+      "entitlements": ["AzureAD:Exchange Administrator", "M365:Compliance Auditor"]
+    }
+  ]
+}

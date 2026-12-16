@@ -1,0 +1,8 @@
+employee_id,sam_account,department,enabled,last_logon,groups
+1001,aokafor,Finance,true,2026-12-10,Finance-Users
+1002,bclarke,IT Support,true,2026-12-14,IT-Support-Team;Domain Admins
+1003,cmensah,Retail,true,2026-12-12,Sales-Users
+1004,dreyes,IT Support,true,2026-11-02,IT-Support-Team;Domain Admins
+1005,ehughes,Operations,true,2026-06-01,Operations-Users
+1008,tmorgan,Sales,true,2026-12-01,Sales-Users
+1006,fadeyemi,Security,true,,Security-Users
