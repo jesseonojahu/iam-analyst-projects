@@ -17,3 +17,9 @@ python3 -m unittest discover -s advanced-iam-provisioning/tests -v
 ```
 
 All sample data is fictional.
+
+## Documentation project
+
+| Project | What it shows |
+|---|---|
+| [`northwind-entra-hybrid-lab`](northwind-entra-hybrid-lab/) | Write-up of an Entra ID and hybrid Active Directory lab, aligned to SC-300 |
